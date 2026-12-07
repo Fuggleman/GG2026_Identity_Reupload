@@ -1,0 +1,211 @@
+[gd_scene format=3 uid="uid://dio8afyanrv4s"]
+
+[ext_resource type="Script" uid="uid://bky88vvcjn0p0" path="res://Scripts/InventoryDisplay.gd" id="1_sd512"]
+[ext_resource type="Script" uid="uid://c6dqmjkfh5537" path="res://Scripts/pause_screen.gd" id="2_jo1ms"]
+[ext_resource type="Texture2D" uid="uid://jkqn7d0xu7mf" path="res://Assets/Circle.png" id="3_psnte"]
+
+[sub_resource type="Theme" id="Theme_psnte"]
+default_font_size = 30
+
+[sub_resource type="Theme" id="Theme_s3jbq"]
+default_font_size = 30
+
+[node name="Hud" type="CanvasLayer" unique_id=1808572033]
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=148499534]
+offset_left = 398.0
+offset_top = 33.0
+offset_right = 770.0
+offset_bottom = 60.0
+value = 100.0
+show_percentage = false
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1378310792 groups=["inventory_panel"]]
+visible = false
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -70.0
+offset_top = -70.0
+offset_right = -30.0
+offset_bottom = -30.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("1_sd512")
+
+[node name="inventorytext1" type="RichTextLabel" parent="PanelContainer" unique_id=128982162]
+layout_mode = 2
+fit_content = true
+autowrap_mode = 0
+
+[node name="inventorytext2" type="RichTextLabel" parent="PanelContainer" unique_id=1797034941]
+visible = false
+layout_mode = 2
+fit_content = true
+autowrap_mode = 0
+
+[node name="PauseScreen" type="Panel" parent="." unique_id=25164981]
+process_mode = 3
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_jo1ms")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PauseScreen" unique_id=88762287]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme = SubResource("Theme_psnte")
+text = "PAUSED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RestartStage" type="Button" parent="PauseScreen" unique_id=1234879180]
+self_modulate = Color(0.5803922, 1, 1, 1)
+layout_mode = 0
+offset_left = 96.0
+offset_top = 114.0
+offset_right = 360.0
+offset_bottom = 378.0
+rotation = -0.29147
+scale = Vector2(0.565, 0.565)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+icon = ExtResource("3_psnte")
+icon_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PauseScreen/RestartStage" unique_id=802442244]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.513275
+offset_top = -45.27433
+offset_right = 67.80533
+offset_bottom = 38.725677
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = SubResource("Theme_s3jbq")
+text = "Restart Stage"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NextStage" type="Button" parent="PauseScreen" unique_id=1506401661]
+self_modulate = Color(0.4745098, 1, 0, 1)
+layout_mode = 0
+offset_left = 790.0
+offset_top = 159.0
+offset_right = 1054.0
+offset_bottom = 423.0
+rotation = 0.38048178
+scale = Vector2(0.565, 0.565)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+icon = ExtResource("3_psnte")
+icon_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PauseScreen/NextStage" unique_id=796940083]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.513275
+offset_top = -45.27433
+offset_right = 67.80533
+offset_bottom = 38.725677
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = SubResource("Theme_s3jbq")
+text = "Next Stage"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PreviousStage" type="Button" parent="PauseScreen" unique_id=1730196440]
+self_modulate = Color(0.8587333, 0.451388, 1, 1)
+layout_mode = 0
+offset_left = 313.99994
+offset_top = 348.0
+offset_right = 577.99994
+offset_bottom = 612.0
+rotation = -0.12566371
+scale = Vector2(0.565, 0.565)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+icon = ExtResource("3_psnte")
+icon_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PauseScreen/PreviousStage" unique_id=645141061]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.513275
+offset_top = -45.27433
+offset_right = 67.80533
+offset_bottom = 38.725677
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = SubResource("Theme_s3jbq")
+text = "Previous Stage"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MainMenu" type="Button" parent="PauseScreen" unique_id=878645903]
+self_modulate = Color(1, 0.41568628, 0, 1)
+layout_mode = 0
+offset_left = 631.0
+offset_top = 398.0
+offset_right = 895.0
+offset_bottom = 662.0
+rotation = 0.25830874
+scale = Vector2(0.565, 0.565)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+icon = ExtResource("3_psnte")
+icon_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PauseScreen/MainMenu" unique_id=2065554056]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.513275
+offset_top = -45.27433
+offset_right = 67.80533
+offset_bottom = 38.725677
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme = SubResource("Theme_s3jbq")
+text = "Main Menu"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="PauseScreen/RestartStage" to="PauseScreen" method="_on_restart_stage_pressed"]
+[connection signal="pressed" from="PauseScreen/NextStage" to="PauseScreen" method="_on_next_stage_pressed"]
+[connection signal="pressed" from="PauseScreen/PreviousStage" to="PauseScreen" method="_on_previous_stage_pressed"]
+[connection signal="pressed" from="PauseScreen/MainMenu" to="PauseScreen" method="_on_main_menu_pressed"]

@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://pkblsf6tupxc"]
+
+[ext_resource type="Script" uid="uid://bky88vvcjn0p0" path="res://Scripts/InventoryDisplay.gd" id="1_wdn4f"]
+
+[node name="inventory" type="Control" unique_id=309176364]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=220322370 groups=["inventory_panel"]]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("1_wdn4f")
+
+[node name="inventorytext1" type="RichTextLabel" parent="PanelContainer" unique_id=803241379]
+layout_mode = 2
+fit_content = true
+autowrap_mode = 0
+
+[node name="inventorytext2" type="RichTextLabel" parent="PanelContainer" unique_id=1706658579]
+visible = false
+layout_mode = 2
+fit_content = true
+autowrap_mode = 0

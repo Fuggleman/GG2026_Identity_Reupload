@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://xnrbv4w3yv37"]
+
+[ext_resource type="Script" uid="uid://ceh31uuctk71h" path="res://Scripts/switch_activated_door.gd" id="1_pyr82"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ld55o"]
+albedo_color = Color(0, 1, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mxdow"]
+material = SubResource("StandardMaterial3D_ld55o")
+size = Vector3(3, 4, 0.5)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mlonc"]
+points = PackedVector3Array(1.5155748, 2.0317461, 0.2896266, -1.5314478, -2.0317461, -0.28169006, -1.5314478, -2.0317461, 0.2896266, -1.5314478, 2.0317461, -0.28169006, 1.5155748, -2.0317461, -0.28169006, 1.5155748, -2.0317461, 0.2896266, -1.5314478, 2.0317461, 0.2896266, 1.5155748, 2.0317461, -0.28169006)
+
+[node name="switchActivatedDoor" type="StaticBody3D" unique_id=1350675757]
+script = ExtResource("1_pyr82")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=891175381]
+mesh = SubResource("BoxMesh_mxdow")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=860348836]
+shape = SubResource("ConvexPolygonShape3D_mlonc")

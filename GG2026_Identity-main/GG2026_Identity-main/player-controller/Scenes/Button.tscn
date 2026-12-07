@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bkyw7o74a5dgq"]
+
+[ext_resource type="Script" uid="uid://c0twseeq7ifsw" path="res://Scripts/buttonTrigger.gd" id="1_p3102"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8bxxr"]
+size = Vector3(0.28259277, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p3102"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a506e"]
+albedo_color = Color(0.31672013, 0.41563928, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a506e"]
+size = Vector3(0.3991089, 1.0054932, 1)
+
+[node name="Button" type="Area3D" unique_id=1698179988]
+script = ExtResource("1_p3102")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=87810314]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=480945565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3587036, 0, 0)
+shape = SubResource("BoxShape3D_8bxxr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1450975511]
+transform = Transform3D(0.30500004, 0, 0, 0, 1, 0, 0, 0, 1, -0.35593063, 0, 0)
+mesh = SubResource("BoxMesh_p3102")
+surface_material_override/0 = SubResource("StandardMaterial3D_a506e")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=799126587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.30650246, 0.002746582, 0)
+shape = SubResource("BoxShape3D_a506e")
+
+[node name="SpawnLocation" type="Node3D" parent="." unique_id=1076564675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24220979, 0.57009125, 0)

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://qcbxhrjjgv8w"]
+
+[ext_resource type="Script" uid="uid://d3iihhea17x51" path="res://Scripts/exit.gd" id="1_35a55"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_luyys"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ydje2"]
+material = SubResource("StandardMaterial3D_luyys")
+size = Vector3(2.72, 0.51, 4.88)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_o64gi"]
+points = PackedVector3Array(-1.3984573, -0.29373014, -2.4787302, 1.3895683, 0.3259524, 2.4787302, 1.3895683, -0.29373014, 2.4787302, 1.3895683, 0.3259524, -2.4787302, -1.3984573, 0.3259524, 2.4787302, -1.3984573, -0.29373014, 2.4787302, 1.3895683, -0.29373014, -2.4787302, -1.3984573, 0.3259524, -2.4787302)
+
+[node name="Exit" type="Area3D" unique_id=168928514]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_35a55")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1163969304]
+mesh = SubResource("BoxMesh_ydje2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1907431489]
+shape = SubResource("ConvexPolygonShape3D_o64gi")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=316736900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1905894, 0)
+billboard = 2
+modulate = Color(1, 0, 0, 1)
+text = "EXIT"
+font_size = 200

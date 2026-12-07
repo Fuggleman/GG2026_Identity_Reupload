@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cxfmfi7b63y6d"]
+
+[ext_resource type="Script" uid="uid://blwsoehy7q2c0" path="res://Scripts/contactSwitch.gd" id="1_u55f7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_winxc"]
+albedo_color = Color(0, 1, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_u55f7"]
+material = SubResource("StandardMaterial3D_winxc")
+size = Vector3(2, 0.3, 2)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_85ng3"]
+points = PackedVector3Array(1, 0.14910714, 1, -0.91428584, -0.14999999, -0.91428584, -0.91428584, -0.14999999, 0.91428584, -1, 0.14910714, -1, 0.91428584, -0.14999999, -0.91428584, -1, 0.14910714, 1, 1, 0.14910714, -1, 0.91428584, -0.14999999, 0.91428584)
+
+[node name="pressure_plate" type="Area3D" unique_id=2095768260]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_u55f7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1140243087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.23373878)
+layers = 3
+mesh = SubResource("BoxMesh_u55f7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1884649735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.23373878)
+shape = SubResource("ConvexPolygonShape3D_85ng3")

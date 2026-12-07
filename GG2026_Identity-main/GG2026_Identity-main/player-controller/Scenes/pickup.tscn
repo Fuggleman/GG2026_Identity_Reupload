@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b5fqicekr1xjn"]
+
+[ext_resource type="Script" uid="uid://cud2nd6p3oile" path="res://Scripts/Item.gd" id="1_v7u4w"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cnuki"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_v7u4w"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_v7u4w"]
+
+[node name="pickup" type="RigidBody3D" unique_id=308953672 groups=["item"]]
+script = ExtResource("1_v7u4w")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1732019533]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_cnuki")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=891175381]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_v7u4w")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=670884679]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2084582504]
+shape = SubResource("SphereShape3D_v7u4w")

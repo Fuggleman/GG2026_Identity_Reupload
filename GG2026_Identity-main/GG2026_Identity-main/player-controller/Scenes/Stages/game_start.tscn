@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://bubytvhp44xk6"]
+
+[ext_resource type="Script" uid="uid://doaaijgcf57r5" path="res://Scenes/game_start.gd" id="1_bmcat"]
+[ext_resource type="AudioStream" uid="uid://bwo5t21c2l3i4" path="res://Assets/SFX_UI_OpenMenu.mp3" id="3_a1yya"]
+[ext_resource type="AudioStream" uid="uid://bm0xx420yckrp" path="res://Assets/SFX_UI_Resume.mp3" id="4_1x857"]
+[ext_resource type="FontFile" uid="uid://cf0ytrp10qfm3" path="res://Assets/iIcefrost.ttf" id="5_8j7rr"]
+
+[node name="GameStart" type="Control" unique_id=1142746582]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_bmcat")
+
+[node name="SelectSFX" type="AudioStreamPlayer" parent="." unique_id=2101009903]
+stream = ExtResource("3_a1yya")
+
+[node name="ConfirmSFX" type="AudioStreamPlayer" parent="." unique_id=837563092]
+stream = ExtResource("4_1x857")
+
+[node name="CancelSFX" type="AudioStreamPlayer" parent="." unique_id=1097530564]
+
+[node name="StartMenu" type="Node2D" parent="." unique_id=1695322082]
+position = Vector2(350, 159)
+
+[node name="Label" type="Label" parent="StartMenu" unique_id=435405531]
+offset_left = -356.0
+offset_top = 64.0
+offset_right = 804.0
+offset_bottom = 206.0
+theme_override_colors/font_color = Color(0.5559493, 0.82292044, 0.9846856, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 125
+text = "Identity"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="StartMenu" unique_id=918744567]
+offset_left = -362.0
+offset_top = 57.0
+offset_right = 798.0
+offset_bottom = 228.0
+theme_override_colors/font_color = Color(0.3055884, 0.91062415, 0.6321942, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 125
+text = "Identity"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start_Button" type="Button" parent="StartMenu" unique_id=1306478386]
+offset_left = 158.0
+offset_top = 216.0
+offset_right = 270.0
+offset_bottom = 268.0
+focus_neighbor_top = NodePath("../Options_Button")
+theme_override_colors/font_color = Color(0.30818462, 0.90998113, 0.6227067, 1)
+theme_override_colors/font_focus_color = Color(0.675119, 0.472328, 0.390266, 1)
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 45
+text = "Start"
+
+[node name="Options_Button" type="Button" parent="StartMenu" unique_id=638971274]
+offset_left = 127.0
+offset_top = 282.0
+offset_right = 307.0
+offset_bottom = 353.0
+focus_neighbor_bottom = NodePath("../Quit_Button")
+theme_override_colors/font_color = Color(0.5568628, 0.8235294, 0.9843137, 1)
+theme_override_colors/font_focus_color = Color(0.305882, 0.619608, 0.34902, 1)
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 45
+text = "Options"
+
+[node name="Quit_Button" type="Button" parent="StartMenu" unique_id=654356071]
+offset_left = 87.0
+offset_top = 363.0
+offset_right = 350.0
+offset_bottom = 434.0
+theme_override_colors/font_color = Color(0.20619461, 0.88692683, 0.9036863, 1)
+theme_override_colors/font_focus_color = Color(0.305229, 0.618032, 0.347506, 1)
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 45
+text = "Close Game
+"
+
+[node name="Start Menu" type="Node2D" parent="StartMenu" unique_id=1568793123]
+position = Vector2(350, 159)
+
+[node name="OptionsMenu" type="Node2D" parent="." unique_id=1877092330]
+visible = false
+
+[node name="Options_Label" type="Label" parent="OptionsMenu" unique_id=1195402177]
+offset_left = 368.0
+offset_top = 17.0
+offset_right = 750.0
+offset_bottom = 294.0
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 100
+text = "Options
+"
+
+[node name="TabBar" type="TabBar" parent="OptionsMenu" unique_id=995672463]
+offset_left = 366.0
+offset_top = 123.0
+offset_right = 689.0
+offset_bottom = 172.0
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 30
+current_tab = 0
+tab_alignment = 1
+clip_tabs = false
+tab_count = 1
+tab_0/title = "Display"
+
+[node name="Display_Options_0" type="Control" parent="OptionsMenu" unique_id=2100622806]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Window_Mode_Label" type="Label" parent="OptionsMenu/Display_Options_0" unique_id=968614562]
+layout_mode = 0
+offset_left = 356.0
+offset_top = 202.0
+offset_right = 554.0
+offset_bottom = 234.0
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 32
+text = "Window Mode"
+
+[node name="Window_Mode" type="OptionButton" parent="OptionsMenu/Display_Options_0" unique_id=2036193548]
+layout_mode = 0
+offset_left = 566.0
+offset_top = 198.0
+offset_right = 598.0
+offset_bottom = 237.0
+rotation = 0.00436575
+theme_override_font_sizes/font_size = 32
+
+[node name="Controls_Options_2" type="Control" parent="OptionsMenu" unique_id=1135579022]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AnimatedSprite2D" type="Sprite2D" parent="OptionsMenu/Controls_Options_2" unique_id=1353792101]
+position = Vector2(537, 350)
+scale = Vector2(0.512179, 0.584532)
+
+[node name="ReturnButton" type="Button" parent="OptionsMenu" unique_id=1876343464]
+offset_left = 449.0
+offset_top = 515.0
+offset_right = 599.0
+offset_bottom = 593.0
+theme_override_fonts/font = ExtResource("5_8j7rr")
+theme_override_font_sizes/font_size = 74
+text = "Back"
+
+[connection signal="pressed" from="StartMenu/Start_Button" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="StartMenu/Options_Button" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="StartMenu/Quit_Button" to="." method="_on_quit_button_pressed"]
+[connection signal="tab_selected" from="OptionsMenu/TabBar" to="." method="_on_tab_bar_tab_selected"]
+[connection signal="item_selected" from="OptionsMenu/Display_Options_0/Window_Mode" to="." method="_on_window_mode_item_selected"]
+[connection signal="pressed" from="OptionsMenu/ReturnButton" to="." method="_on_return_button_pressed"]

@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://dqrbqubndpg76"]
+
+[ext_resource type="PackedScene" uid="uid://b5fqicekr1xjn" path="res://Scenes/pickup.tscn" id="1_8360m"]
+[ext_resource type="PackedScene" uid="uid://bg2xgoocaqymp" path="res://Scenes/door1.tscn" id="1_s6sxs"]
+[ext_resource type="PackedScene" uid="uid://du2wosgki353" path="res://Scenes/door2.tscn" id="2_4spo5"]
+[ext_resource type="PackedScene" uid="uid://2bhi5c03m82u" path="res://Scenes/wholePlayer.tscn" id="3_kiyla"]
+[ext_resource type="PackedScene" uid="uid://dio8afyanrv4s" path="res://Scenes/HUD.tscn" id="4_vk7vg"]
+[ext_resource type="PackedScene" uid="uid://n2b2fqjpavhq" path="res://Scenes/enemy1.tscn" id="5_4m5kt"]
+
+[node name="TestEnvironment3" type="Node3D" unique_id=1434951512]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=584049610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.184082, 0, -0.54629517)
+use_collision = true
+size = Vector3(19.124023, 1, 7.254944)
+
+[node name="key" parent="CSGBox3D" unique_id=308953672 instance=ExtResource("1_8360m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.743123, 2.9436655, 1.7833148)
+item_name = "red key"
+
+[node name="wall" type="CSGBox3D" parent="CSGBox3D" unique_id=404497011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7484484, 2.454893, 2.710467)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 1.7365875)
+
+[node name="wall2" type="CSGBox3D" parent="CSGBox3D" unique_id=675432061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7484484, 2.454893, -2.0929446)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 2.9439774)
+
+[node name="wall3" type="CSGBox3D" parent="CSGBox3D" unique_id=884280900]
+transform = Transform3D(-0.044819202, 0, -5.9998326, 0, 2, 0, 5.9998326, 0, -0.044819202, 0.06747246, -1.4614606, 4.194901)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 2.9439774)
+
+[node name="door2" parent="CSGBox3D" unique_id=1350675757 instance=ExtResource("1_s6sxs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.503974, 1.722476, 0.49)
+needs_item = "blue key"
+
+[node name="wholePlayer" parent="CSGBox3D" unique_id=822012198 instance=ExtResource("3_kiyla")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.10661, 0)
+
+[node name="Player" parent="CSGBox3D/wholePlayer" index="0" unique_id=1059846805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9836988, 0, 8.500181)
+
+[node name="OtherBody" parent="CSGBox3D/wholePlayer" index="1" unique_id=1719619028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9198632, -1.0160108, -0.63642025)
+
+[node name="Hud" parent="CSGBox3D" unique_id=1808572033 instance=ExtResource("4_vk7vg")]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="CSGBox3D" unique_id=89058894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+omni_range = 15.0
+
+[node name="enemy" parent="CSGBox3D" unique_id=2016756074 instance=ExtResource("5_4m5kt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.8025682, -4)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=262438971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1317644, 4.7683716e-07, 7.9878416)
+use_collision = true
+size = Vector3(19.124023, 1, 7.254944)
+
+[node name="key" parent="CSGBox3D2" unique_id=659436529 instance=ExtResource("1_8360m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.9851503, 2.9436655, -2.3201265)
+item_name = "blue key"
+
+[node name="wall" type="CSGBox3D" parent="CSGBox3D2" unique_id=757857270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7484484, 2.454893, 2.710467)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 1.7365875)
+
+[node name="wall2" type="CSGBox3D" parent="CSGBox3D2" unique_id=1459843918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7484484, 2.454893, -2.0929446)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 2.9439774)
+
+[node name="door" parent="CSGBox3D2" unique_id=1567908298 instance=ExtResource("2_4spo5")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.3639727, 2.5317464, 0.48999977)
+needs_item = "red key"
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=956210686]
+transform = Transform3D(-0.0064925924, 0, 0.9999789, 0, 1, 0, -0.9999789, 0, -0.0064925924, -18.59849, 1.9073486e-06, 3.6806026)
+use_collision = true
+size = Vector3(19.124023, 1, 7.254944)
+
+[editable path="CSGBox3D/key"]
+[editable path="CSGBox3D/wholePlayer"]

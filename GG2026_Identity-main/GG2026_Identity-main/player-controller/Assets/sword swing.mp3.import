@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bqw28c6fhtdbc"
+path="res://.godot/imported/sword swing.mp3-c8ebf003f181a7c262c6b8ebc2a2962b.mp3str"
+
+[deps]
+
+source_file="res://Assets/sword swing.mp3"
+dest_files=["res://.godot/imported/sword swing.mp3-c8ebf003f181a7c262c6b8ebc2a2962b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

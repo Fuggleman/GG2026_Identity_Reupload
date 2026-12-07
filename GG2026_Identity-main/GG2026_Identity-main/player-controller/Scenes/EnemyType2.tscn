@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://4u6usv701duy"]
+
+[ext_resource type="Script" uid="uid://cd50cfb23strj" path="res://Scripts/enemyType2.gd" id="1_pakdq"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wovta"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_xeo28"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kpr8r"]
+albedo_color = Color(0.98242885, 0, 0.105534546, 1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_m1htj"]
+radius = 0.5449219
+
+[node name="Enemy" type="CharacterBody3D" unique_id=2103855238 groups=["enemy"]]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_pakdq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=585913065]
+shape = SubResource("CapsuleShape3D_wovta")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1396497336]
+mesh = SubResource("CapsuleMesh_xeo28")
+surface_material_override/0 = SubResource("StandardMaterial3D_kpr8r")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1669145820]
+collision_layer = 3
+collision_mask = 3
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=180415736]
+shape = SubResource("CapsuleShape3D_m1htj")
+
+[node name="Timer" type="Timer" parent="." unique_id=26796879]
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

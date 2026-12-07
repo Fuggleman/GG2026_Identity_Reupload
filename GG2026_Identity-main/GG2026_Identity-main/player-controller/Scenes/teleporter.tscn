@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dmffc7wj1i0dk"]
+
+[ext_resource type="Script" uid="uid://1hdkipfr3dh3" path="res://Scripts/teleporter.gd" id="1_uqvdf"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cx2lq"]
+height = 0.155
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uqvdf"]
+albedo_color = Color(0.4627451, 0.16078432, 0.83137256, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_75k4i"]
+lightmap_size_hint = Vector2i(12, 2)
+inner_radius = 0.3
+outer_radius = 0.35
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_73k1r"]
+albedo_color = Color(0, 1, 1, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_vi5sq"]
+inner_radius = 0.15
+outer_radius = 0.2
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_itjrl"]
+points = PackedVector3Array(0.082446225, 0.0775, 0.4400578, -0.08651229, -0.0775, -0.4617605, -0.14427756, -0.0775, -0.44729656, 0.14427756, -0.0775, 0.44729656, 0.42627367, 0.0775, -0.13741037, -0.4400578, 0.0775, -0.082446225, -0.4039048, -0.0775, 0.24525374, 0.4617605, -0.0775, 0.08651229, -0.082446225, 0.0775, -0.4400578, 0.2884647, -0.0775, -0.37515777, -0.2749069, 0.0775, 0.3575254, 0.35743928, 0.0775, 0.27499306, -0.4039048, -0.0775, -0.24525374, -0.14427756, -0.0775, 0.44729656, 0.1787627, 0.0775, -0.41248956, -0.2749069, 0.0775, -0.3575254, 0.43283266, -0.0775, -0.18757889, 0.2884647, -0.0775, 0.37515777, -0.41248956, 0.0775, 0.1787627, -0.4617605, -0.0775, 0.08651229, 0.35743928, 0.0775, -0.27499306, 0.4400578, 0.0775, 0.082446225, 0.08651229, -0.0775, -0.4617605, -0.082446225, 0.0775, 0.4400578, 0.40399522, -0.0775, 0.24525374, 0.23372684, 0.0775, 0.3850075, -0.2884647, -0.0775, 0.37515777, -0.2884647, -0.0775, -0.37515777, -0.35743928, 0.0775, -0.27499306, -0.4617605, -0.0775, -0.08651229, 0.4617605, -0.0775, -0.08651229, -0.08651229, -0.0775, 0.4617605)
+
+[node name="Teleporter" type="Area3D" unique_id=1036987007]
+script = ExtResource("1_uqvdf")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=494751006]
+mesh = SubResource("CylinderMesh_cx2lq")
+surface_material_override/0 = SubResource("StandardMaterial3D_uqvdf")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MeshInstance3D" unique_id=2139178892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.175488, 0)
+mesh = SubResource("TorusMesh_75k4i")
+surface_material_override/0 = SubResource("StandardMaterial3D_73k1r")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MeshInstance3D" unique_id=472893676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0982434, 0)
+mesh = SubResource("TorusMesh_vi5sq")
+surface_material_override/0 = SubResource("StandardMaterial3D_73k1r")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1480628903]
+shape = SubResource("ConvexPolygonShape3D_itjrl")

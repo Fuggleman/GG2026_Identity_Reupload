@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c5syr3on72cpb"]
+
+[ext_resource type="PackedScene" uid="uid://2bhi5c03m82u" path="res://Scenes/wholePlayer.tscn" id="1_bdka0"]
+[ext_resource type="PackedScene" uid="uid://cuu3ketdxitb0" path="res://Scenes/HUD.tscn" id="2_5o8re"]
+[ext_resource type="PackedScene" uid="uid://b5fqicekr1xjn" path="res://Scenes/pickup.tscn" id="3_ksaap"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wovta"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_xeo28"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kpr8r"]
+albedo_color = Color(0.98242885, 0, 0.105534546, 1)
+
+[node name="Hud" parent="." unique_id=213376199 instance=ExtResource("2_5o8re")]
+
+[node name="pickup" parent="." unique_id=308953672 instance=ExtResource("3_ksaap")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2211894, 2.4781923)
+item_name = "key"

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bg72kyhdi2t10"]
+
+[ext_resource type="Script" uid="uid://bf34nr000gmkc" path="res://Scripts/enemy_spawnerType2.gd" id="1_0vjke"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4l853"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_u7cdh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dg7rp"]
+albedo_color = Color(0.8570105, 0.030147105, 0.01336899, 1)
+
+[node name="EnemySpawner" type="Node3D" unique_id=1474319753]
+script = ExtResource("1_0vjke")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=113576060]
+transform = Transform3D(1, 0, 0, 0, 0.046458244, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1689628428]
+shape = SubResource("BoxShape3D_4l853")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=990995915]
+mesh = SubResource("BoxMesh_u7cdh")
+surface_material_override/0 = SubResource("StandardMaterial3D_dg7rp")
+
+[node name="SpawnLocation" type="Node3D" parent="." unique_id=1426891604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52041847, 0)
+
+[node name="Timer" type="Timer" parent="." unique_id=514022921]
+wait_time = 5.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

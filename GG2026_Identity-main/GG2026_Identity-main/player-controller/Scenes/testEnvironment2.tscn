@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://cm28p8vl7k4sm"]
+
+[ext_resource type="PackedScene" uid="uid://2bhi5c03m82u" path="res://Scenes/wholePlayer.tscn" id="1_jvfnx"]
+[ext_resource type="PackedScene" uid="uid://dio8afyanrv4s" path="res://Scenes/HUD.tscn" id="2_ugddt"]
+[ext_resource type="PackedScene" uid="uid://b5fqicekr1xjn" path="res://Scenes/pickup.tscn" id="3_jjqfu"]
+[ext_resource type="PackedScene" uid="uid://bg2xgoocaqymp" path="res://Scenes/door1.tscn" id="4_ho2kg"]
+[ext_resource type="PackedScene" uid="uid://xnrbv4w3yv37" path="res://Scenes/switchActivatedDoor.tscn" id="5_svjj4"]
+[ext_resource type="PackedScene" uid="uid://cxfmfi7b63y6d" path="res://Scenes/pressure_plate.tscn" id="6_h85dg"]
+[ext_resource type="PackedScene" uid="uid://cknfxm24l1bnj" path="res://Scenes/EnemySpawner.tscn" id="7_d0qpb"]
+
+[sub_resource type="Animation" id="Animation_jvj7f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-9.622161, 2.3185973, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_sxlop"]
+resource_name = "open_animation"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-9.622161, 2.3185973, 0), Vector3(-9.622161, 2.3185973, 2.9613633)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_28u4c"]
+_data = {
+&"RESET": SubResource("Animation_jvj7f"),
+&"old_animation": SubResource("Animation_sxlop")
+}
+
+[sub_resource type="Animation" id="Animation_426ji"]
+resource_name = "open_animation"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-9.622161, 2.3185973, 0), Vector3(-9.622161, 2.3185973, -2.6511087)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_lk4vw"]
+_data = {
+&"open_animation": SubResource("Animation_426ji")
+}
+
+[sub_resource type="Animation" id="Animation_28u4c"]
+resource_name = "open_animation"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-9.622161, 2.3185973, 0), Vector3(-9.622161, 2.3185973, 2.8268583)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3qio8"]
+_data = {
+&"open_animation": SubResource("Animation_28u4c")
+}
+
+[node name="TestEnvironment" type="Node3D" unique_id=338091461]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=562769992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.583984, 0, -0.54629517)
+use_collision = true
+size = Vector3(111.92383, 1, 7.254944)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=817350869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.583984, 0.626709, -4.0638814)
+use_collision = true
+size = Vector3(111.92383, 2.253418, 0.57728577)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=1287900181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.583984, 0.626709, -5.3484106)
+use_collision = true
+size = Vector3(111.92383, 2.253418, 0.57728577)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=1712854397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.583984, 0.626709, -12.9558935)
+use_collision = true
+size = Vector3(111.92383, 2.253418, 0.57728577)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=34612239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.583984, 0.626709, 3.1919794)
+use_collision = true
+size = Vector3(111.92383, 2.253418, 0.57728577)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1820934624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.583984, 0, -8.99264)
+use_collision = true
+size = Vector3(111.92383, 1, 7.254944)
+
+[node name="wholePlayer" parent="." unique_id=822012198 groups=["player"] instance=ExtResource("1_jvfnx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.10661, 0)
+
+[node name="Player" parent="wholePlayer" index="0" unique_id=1059846805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.203461)
+
+[node name="OtherBody" parent="wholePlayer" index="1" unique_id=1719619028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.407621, -0.6786375, -0.9652891)
+
+[node name="Hud" parent="." unique_id=213376199 instance=ExtResource("2_ugddt")]
+
+[node name="pickup" parent="." unique_id=308953672 instance=ExtResource("3_jjqfu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.408384, 1.2211894, -0.09661603)
+item_name = "key"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1309948083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+light_energy = 2.0
+omni_range = 50.0
+
+[node name="door2" parent="." unique_id=694871263 instance=ExtResource("4_ho2kg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -17.689632, 1.722476, -8.952637)
+needs_item = "key"
+
+[node name="switchActivatedDoor" parent="." unique_id=1350675757 instance=ExtResource("5_svjj4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.622161, 2.3185973, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="switchActivatedDoor" unique_id=222936665]
+libraries/ = SubResource("AnimationLibrary_28u4c")
+libraries/anim1 = SubResource("AnimationLibrary_lk4vw")
+
+[node name="switchActivatedDoor2" parent="." unique_id=975739904 instance=ExtResource("5_svjj4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.622161, 2.3185973, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="switchActivatedDoor2" unique_id=371787372]
+libraries/ = SubResource("AnimationLibrary_28u4c")
+libraries/anim1 = SubResource("AnimationLibrary_3qio8")
+
+[node name="pressure_plate" parent="." unique_id=2095768260 node_paths=PackedStringArray("linked_animators") instance=ExtResource("6_h85dg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.43503, 0.56321144, -9.262825)
+linked_animators = [NodePath("../switchActivatedDoor"), NodePath("../switchActivatedDoor2")]
+
+[node name="wall" type="CSGBox3D" parent="." unique_id=844363406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.93253, 2.454893, 2.164172)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 1.7365875)
+
+[node name="wall2" type="CSGBox3D" parent="." unique_id=401846783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.93253, 2.454893, -2.6392398)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 2.9439774)
+
+[node name="wall3" type="CSGBox3D" parent="." unique_id=1562312169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.479519, 2.454893, -6.610182)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 2.9439774)
+
+[node name="wall4" type="CSGBox3D" parent="." unique_id=646606502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.479519, 2.454893, -11.723836)
+use_collision = true
+size = Vector3(0.31384277, 4.4675293, 2.9439774)
+
+[node name="EnemySpawner" parent="." unique_id=1474319753 instance=ExtResource("7_d0qpb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.292727, 0.53986883, 0)
+
+[node name="EnemySpawner2" parent="." unique_id=188616008 instance=ExtResource("7_d0qpb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.106676, 0.53986883, -8.969767)
+
+[editable path="wholePlayer"]
+[editable path="pickup"]

@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://2bhi5c03m82u"]
+
+[ext_resource type="Script" uid="uid://be4l11r1ja8bb" path="res://Scripts/whole_player.gd" id="1_vgraf"]
+[ext_resource type="PackedScene" uid="uid://36umvkgpc5wr" path="res://Scenes/currentPlayer.tscn" id="2_43t07"]
+[ext_resource type="Script" uid="uid://fv25440460ta" path="res://Scripts/passiveRegenTimer.gd" id="3_43t07"]
+[ext_resource type="AudioStream" uid="uid://dc0jfd4rn7kfc" path="res://Assets/death1.mp3" id="4_ab544"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ab544"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_vgraf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vgraf"]
+albedo_color = Color(4.1392445e-06, 0.5635679, 0.8549439, 1)
+
+[node name="wholePlayer" type="Node3D" unique_id=822012198]
+script = ExtResource("1_vgraf")
+
+[node name="Player" parent="." unique_id=1059846805 groups=["player"] instance=ExtResource("2_43t07")]
+collision_layer = 1
+
+[node name="OtherBody" type="CharacterBody3D" parent="." unique_id=1719619028 groups=["player"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.850434, 0, 0)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="OtherBody" unique_id=329537863]
+shape = SubResource("CapsuleShape3D_ab544")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OtherBody" unique_id=1286041329]
+mesh = SubResource("CapsuleMesh_vgraf")
+surface_material_override/0 = SubResource("StandardMaterial3D_vgraf")
+
+[node name="Timer" type="Timer" parent="." unique_id=926295598]
+wait_time = 2.0
+script = ExtResource("3_43t07")
+
+[node name="DeathSFX" type="AudioStreamPlayer3D" parent="." unique_id=1402905906]
+stream = ExtResource("4_ab544")
+volume_db = 80.0
+max_db = 6.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

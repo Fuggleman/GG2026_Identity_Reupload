@@ -1,0 +1,211 @@
+[gd_scene format=3 uid="uid://bpnrppc8rba2k"]
+
+[ext_resource type="PackedScene" uid="uid://2bhi5c03m82u" path="res://Scenes/wholePlayer.tscn" id="1_7ss7d"]
+[ext_resource type="PackedScene" uid="uid://dio8afyanrv4s" path="res://Scenes/HUD.tscn" id="2_4c7g8"]
+[ext_resource type="Script" uid="uid://cud2nd6p3oile" path="res://Scripts/Item.gd" id="3_luyys"]
+[ext_resource type="PackedScene" uid="uid://bg2xgoocaqymp" path="res://Scenes/door1.tscn" id="4_ydje2"]
+[ext_resource type="PackedScene" uid="uid://dmffc7wj1i0dk" path="res://Scenes/teleporter.tscn" id="5_o64gi"]
+[ext_resource type="PackedScene" uid="uid://qcbxhrjjgv8w" path="res://Scenes/exit.tscn" id="6_4c7g8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_onbsw"]
+albedo_color = Color(0, 1, 0, 1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cnuki"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_v7u4w"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_htypx"]
+albedo_color = Color(0, 0, 1, 1)
+
+[node name="TestEnvironment" type="Node3D" unique_id=338091461]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=562769992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.691345, 0, 2.6463165)
+use_collision = true
+size = Vector3(30.13855, 1, 13.640167)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=817350869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.765869, 3.6521606, -4.0638814)
+use_collision = true
+size = Vector3(30.287598, 8.304321, 0.57728577)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=190490299]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.2504141, 3.6521606, 2.764976)
+use_collision = true
+size = Vector3(14.171387, 8.304321, 0.57728577)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=104396826]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -26.709496, 3.6521606, 2.764976)
+use_collision = true
+size = Vector3(14.171387, 8.304321, 0.57728577)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=29931266]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.645857, 3.6521606, 7.4760356)
+use_collision = true
+size = Vector3(4.7492676, 8.304321, 0.57728577)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=779864696]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.645857, 3.6521606, -2.0055022)
+use_collision = true
+size = Vector3(4.7492676, 8.304321, 0.57728577)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="." unique_id=969840478]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.645857, 6.789215, 2.7574944)
+use_collision = true
+size = Vector3(4.7979736, 2.0302124, 0.57728577)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=34612239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.800812, 3.6576233, 9.569811)
+use_collision = true
+size = Vector3(30.357483, 8.315247, 0.57728577)
+material = SubResource("StandardMaterial3D_onbsw")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=2145731552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.691345, 0, -20.777136)
+use_collision = true
+size = Vector3(30.13855, 1, 13.640167)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=786310816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.765869, 3.6521606, -27.487333)
+use_collision = true
+size = Vector3(30.287598, 8.304321, 0.57728577)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="." unique_id=1514762006]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.2504141, 3.6521606, -20.658476)
+use_collision = true
+size = Vector3(14.171387, 8.304321, 0.57728577)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="." unique_id=963024925]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -26.709496, 3.6521606, -20.658476)
+use_collision = true
+size = Vector3(14.171387, 8.304321, 0.57728577)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="." unique_id=1368548130]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.645857, 3.6521606, -15.947416)
+use_collision = true
+size = Vector3(4.7492676, 8.304321, 0.57728577)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="." unique_id=1470403515]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.645857, 3.6521606, -25.428955)
+use_collision = true
+size = Vector3(4.7492676, 8.304321, 0.57728577)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="." unique_id=19327215]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.645857, 6.789215, -20.641605)
+use_collision = true
+size = Vector3(4.7492676, 2.0302124, 0.57728577)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=551154311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.800812, 3.6576233, -13.8536415)
+use_collision = true
+size = Vector3(30.357483, 8.315247, 0.57728577)
+
+[node name="wholePlayer" parent="." unique_id=822012198 groups=["player"] instance=ExtResource("1_7ss7d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.10661, 0)
+prevStage = "res://Scenes/Stages/game_start.tscn"
+thisStage = "res://Scenes/Stages/stage1.tscn"
+nextStage = "res://Scenes/Stages/stage2.tscn"
+
+[node name="Player" parent="wholePlayer" index="0" unique_id=1059846805]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.9540005, 0, 3.1429615)
+
+[node name="OtherBody" parent="wholePlayer" index="1" unique_id=1719619028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5145769, -0.6786375, -21.233383)
+
+[node name="Hud" parent="." unique_id=213376199 instance=ExtResource("2_4c7g8")]
+
+[node name="pickup" type="RigidBody3D" parent="." unique_id=308953672 groups=["item"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.944088, 1.2211894, -16.299927)
+script = ExtResource("3_luyys")
+item_name = "Blue Key"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pickup" unique_id=1732019533]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_cnuki")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="pickup" unique_id=891175381]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = SubResource("CapsuleMesh_v7u4w")
+surface_material_override/0 = SubResource("StandardMaterial3D_htypx")
+
+[node name="Label3D4" type="Label3D" parent="pickup" unique_id=1611699309]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.082151, 0)
+billboard = 2
+modulate = Color(0, 0, 1, 1)
+text = "Blue Key"
+font_size = 64
+autowrap_mode = 2
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1309948083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8718796, 5, 3.041495)
+light_energy = 2.0
+omni_range = 50.0
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="." unique_id=1691095952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.522865, 7.593756, 3.041495)
+light_energy = 2.0
+omni_range = 50.0
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=2026698042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8718796, 5, -20.630758)
+light_energy = 2.0
+omni_range = 50.0
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=738085840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.795301, 7.7495966, -20.630758)
+light_energy = 2.0
+omni_range = 50.0
+
+[node name="door2" parent="." unique_id=694871263 instance=ExtResource("4_ydje2")]
+transform = Transform3D(-6.862688e-08, 0, 1, 0, 1.36, 0, -1.57, 0, -4.371139e-08, -16.66, 3.062, 2.715)
+needs_item = "Blue Key"
+
+[node name="MeshInstance3D" parent="door2" index="0" unique_id=891175381]
+transform = Transform3D(1, 0, 1.7763568e-15, 0, 1, 0, 0, 0, 1, 0, 0, 0.056617737)
+
+[node name="Teleporter" parent="." unique_id=1036987007 node_paths=PackedStringArray("destinationMarker") instance=ExtResource("5_o64gi")]
+transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -14.819233, 0.4761802, -25.14746)
+destinationMarker = NodePath("../Node3D")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1946002647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.387873, 1.9843016, -1.427222)
+
+[node name="Label3D" type="Label3D" parent="." unique_id=5628878]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.346481, 3.3466063, 7.052609)
+text = "Press 'E' to don your mask and change your perspective!"
+font_size = 64
+autowrap_mode = 2
+
+[node name="Label3D2" type="Label3D" parent="." unique_id=1886417641]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.346481, 3.3466063, -1.7730136)
+text = "You'll need a key to get through this door."
+font_size = 64
+autowrap_mode = 2
+
+[node name="Label3D3" type="Label3D" parent="." unique_id=179437870]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.346481, 3.3466063, -25.042913)
+text = "Teleporters will transport items, but not living beings."
+font_size = 64
+autowrap_mode = 2
+
+[node name="Label3D4" type="Label3D" parent="." unique_id=1769831479]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.346481, 3.3466063, -16.24705)
+text = "Touch an item to pick it up, and press 'Q' to throw it."
+font_size = 64
+autowrap_mode = 2
+
+[node name="Exit" parent="." unique_id=168928514 instance=ExtResource("6_4c7g8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.561876, 0.5711472, 2.7920723)
+
+[node name="Exit2" parent="." unique_id=496139783 instance=ExtResource("6_4c7g8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.561876, 0.5711472, -20.776)
+
+[editable path="wholePlayer"]
+[editable path="door2"]
